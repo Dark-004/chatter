@@ -1,0 +1,18 @@
+# Android build
+/build
+/app/build
+/.gradle
+
+# Android Studio
+/.idea
+*.iml
+
+# Local config
+local.properties
+
+# Keystore
+*.jks
+
+# OS files
+.DS_Store
+Thumbs.db

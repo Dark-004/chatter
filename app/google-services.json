@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "491115128576",
+    "project_id": "chatter-f176d",
+    "storage_bucket": "chatter-f176d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:491115128576:android:36682acc0eb2d552a275e5",
+        "android_client_info": {
+          "package_name": "com.example.chatter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7A0FF_iAxplQ4RDr7DUNZwVgvT5UAEe4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
